@@ -1,0 +1,25 @@
+h1{
+    color: blue;
+    font-size: 69px;
+}
+
+p{
+    font-size: 44px;
+}
+
+ol{
+    font-size: 20px
+}
+
+.new{
+    color: red;
+}
+
+button{
+    background-color: brown;
+    color: yellow;
+    width: 100px;
+    height: 100px;
+    font-size: 35px;
+    border-radius: 30px;
+}
